@@ -156,6 +156,14 @@ My research interests revolve around machine learning and its applications. Rela
             11/2026:
           </td>
           <td style="text-align: justify; padding: 4px 8px; line-height: 1.4;">
+            Two papers was accepted by <strong>The AAAI Conference on Artificial Intelligence (AAAI 2027)</strong>. Congrats to Tao and Xinxin!
+          </td>
+ </tr>
+ <tr>
+          <td width="50" style="text-align: justify; padding: 4px 8px; line-height: 1.4;">
+            11/2026:
+          </td>
+          <td style="text-align: justify; padding: 4px 8px; line-height: 1.4;">
             One paper was accepted by <strong>IEEE Transactions on Image Processing (T-IP)</strong>. Congrats to Xiaoliu!
           </td>
   </tr>
