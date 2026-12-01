@@ -151,22 +151,31 @@ My research interests revolve around machine learning and its applications. Rela
       style="width: 100%; text-align: justify; border-spacing: 0; border-collapse: collapse;"
     >
       <tbody>
- <tr>
+        <tr>
           <td width="50" style="text-align: justify; padding: 4px 8px; line-height: 1.4;">
-            11/2026:
+            12/2026:
           </td>
           <td style="text-align: justify; padding: 4px 8px; line-height: 1.4;">
             Two papers was accepted by <strong>The AAAI Conference on Artificial Intelligence (AAAI 2027)</strong>. Congrats to Tao and Xinxin!
           </td>
- </tr>
- <tr>
+        </tr>
+        
+        <tr>
+          <td width="50" style="text-align: justify; padding: 4px 8px; line-height: 1.4;">
+            11/2026:
+          </td>
+          <td style="text-align: justify; padding: 4px 8px; line-height: 1.4;">
+            I am deeply honored to be invited to join the Youth Editorial Board for <strong>Big Data Mining and Analytics（BDMA） (JCR Q1, CCF T1)</strong>.
+          </td>
+        </tr>
+        <tr>
           <td width="50" style="text-align: justify; padding: 4px 8px; line-height: 1.4;">
             11/2026:
           </td>
           <td style="text-align: justify; padding: 4px 8px; line-height: 1.4;">
             One paper was accepted by <strong>IEEE Transactions on Image Processing (T-IP)</strong>. Congrats to Xiaoliu!
           </td>
-  </tr>
+        </tr>
   <tr>
           <td width="50" style="text-align: justify; padding: 4px 8px; line-height: 1.4;">
             05/2026:
