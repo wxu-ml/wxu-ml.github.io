@@ -92,8 +92,8 @@ My research interests revolve around machine learning and its applications. Rela
 
       <p style="font-size: 16px; margin-top: 10px; text-align: justify;">
         My research interests revolve around machine learning and its
-        applications. Related research topics include Robust AI, Effecient AI,
-        Multimodal Learning, Cross-domain Learning, and more.
+        applications. Related research topics include Robust AI, Efficient AI,
+        Multimodal AI, and more.
       </p>
     </div>
   </div>
