@@ -24,7 +24,7 @@ Welcome to my homepage! I am Dr. Xu Wang. I am currently an Associate Professor 
 </p>
 
 <p align="justify" style="font-size: 17px;">
-My research interests revolve around machine learning and its applications. Related research topics include Robust AI, Effecient AI, multimodal learning, cross-domain learning, and more. 
+My research interests revolve around machine learning and its applications. Related research topics include Robust AI, Efficient AI, Multimodal AI, and more. 
 <a href="https://scholar.google.com/citations?user=XTOXhy4AAAAJ&hl=en"></a> 
 </p>
 </div> -->
