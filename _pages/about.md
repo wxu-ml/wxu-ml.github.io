@@ -156,7 +156,7 @@ My research interests revolve around machine learning and its applications. Rela
             12/2026:
           </td>
           <td style="text-align: justify; padding: 4px 8px; line-height: 1.4;">
-            Two papers were accepted by <strong>The Fifteenth International Conference on Learning Representations (ICLR 2027)</strong>. Congrats to Tao, Tiancai and Kehan!
+            Two papers were accepted by <strong>The Fifteenth International Conference on Learning Representations (ICLR 2027)</strong>. Congrats to Tao, Tiancai and Kehan (Undergraduate Student)!
           </td>
         </tr>
        <tr>
