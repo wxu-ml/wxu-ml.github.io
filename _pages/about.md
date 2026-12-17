@@ -151,6 +151,14 @@ My research interests revolve around machine learning and its applications. Rela
       style="width: 100%; text-align: justify; border-spacing: 0; border-collapse: collapse;"
     >
       <tbody>
+       <tr>
+          <td width="50" style="text-align: justify; padding: 4px 8px; line-height: 1.4;">
+            01/2026:
+          </td>
+          <td style="text-align: justify; padding: 4px 8px; line-height: 1.4;">
+            I will serve as the Area Chair (AC) for <strong>The 35th ACM International Conference on Multimedia (ACM MM 2027)</strong>, which will be held in Hong Kong SAR, China, on 8–12 November 2027.
+          </td>
+        </tr>
         <tr>
           <td width="50" style="text-align: justify; padding: 4px 8px; line-height: 1.4;">
             12/2026:
