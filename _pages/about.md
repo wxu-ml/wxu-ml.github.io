@@ -151,6 +151,14 @@ My research interests revolve around machine learning and its applications. Rela
       style="width: 100%; text-align: justify; border-spacing: 0; border-collapse: collapse;"
     >
       <tbody>
+         <tr>
+          <td width="50" style="text-align: justify; padding: 4px 8px; line-height: 1.4;">
+            12/2026:
+          </td>
+          <td style="text-align: justify; padding: 4px 8px; line-height: 1.4;">
+            Two papers were accepted by <strong>The Fifteenth International Conference on Learning Representations (ICLR 2027)</strong>. Congrats to Tao, Tiancai and Kehan!
+          </td>
+        </tr>
        <tr>
           <td width="50" style="text-align: justify; padding: 4px 8px; line-height: 1.4;">
             12/2026:
